@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# uv
+uv.lock
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Project data — never commit raw or processed data
+data/
+!data/.gitkeep
+*.parquet
+*.sdf
+*.mol2
+*.pdb
+*.cif
+*.h5
+*.zip
+*.tar.gz
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Cassettes — keep VCR cassettes (they're test fixtures)
+!tests/cassettes/*.yaml
