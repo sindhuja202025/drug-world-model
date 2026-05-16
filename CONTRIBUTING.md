@@ -27,6 +27,22 @@ Do **not** use conda for this repo.
 3. Open a draft PR early — even one commit is fine — so reviewers see direction.
 4. Mark ready for review when `make lint && make typecheck && make test` pass.
 
+## Recording and Refreshing VCR Cassettes
+
+Tests that call external APIs (like ChEMBL) use VCR cassettes to record and replay HTTP interactions. This lets CI run offline.
+
+### To record a new cassette:
+
+1. Add your test with `with vcr.use_cassette("my_cassette_name.yaml"):` (see `tests/test_ingest_chembl_live.py` for an example).
+2. Run `uv run pytest tests/your_test.py -v` with network access. VCR will record the HTTP interaction to `tests/cassettes/my_cassette_name.yaml`.
+3. Commit the cassette file.
+
+### To refresh an existing cassette:
+
+Delete the cassette file from `tests/cassettes/` and re-run the test with network access.
+
+**Note:** Keep cassettes under 200 KB. If a cassette is too large, reduce the data (e.g., fewer pages or records) or configure VCR to filter headers (see `tests/conftest.py`).
+
 ## What we expect in a PR
 
 - **Every changed line traces to the issue.** No drive-by refactors.

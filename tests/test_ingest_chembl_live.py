@@ -12,7 +12,7 @@ def test_iter_activities_with_cassette(vcr):
     2. Each activity can be converted to an Assay (or None) without exceptions
     """
     with vcr.use_cassette("chembl_CHEMBL2842_activities.yaml"):
-        activities = list(iter_activities_by_target("CHEMBL2842", max_pages=1))
+        activities = list(iter_activities_by_target("CHEMBL2842", max_pages=1, limit_per_page=50))
 
         # Assert we got at least some activities
         assert len(activities) > 0, "Expected at least one activity from CHEMBL2842"
