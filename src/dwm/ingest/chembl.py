@@ -7,6 +7,12 @@ from typing import Any
 import httpx
 from tenacity import retry, stop_after_attempt, wait_exponential
 
+try:
+    from vcr.errors import CannotOverwriteExistingCassetteException
+except ImportError:
+    # Fallback if vcr not installed (for non-test code paths)
+    CannotOverwriteExistingCassetteException = Exception  # type: ignore
+
 from dwm.schemas import Assay
 
 CHEMBL_BASE = "https://www.ebi.ac.uk/chembl/api/data"
@@ -18,10 +24,15 @@ _NM_UNITS = {"nM"}
 
 @retry(stop=stop_after_attempt(4), wait=wait_exponential(multiplier=1, min=2, max=20))
 def _get_page(client: httpx.Client, url: str, params: dict[str, Any]) -> dict[str, Any]:
-    r = client.get(url, params=params, timeout=60.0)
-    r.raise_for_status()
-    data: dict[str, Any] = r.json()
-    return data
+    try:
+        r = client.get(url, params=params, timeout=60.0)
+        r.raise_for_status()
+        data: dict[str, Any] = r.json()
+        return data
+
+    except CannotOverwriteExistingCassetteException:
+        # VCR cassette error: fail fast, don't retry (this is not a network error)
+        raise
 
 
 def iter_activities_by_target(
