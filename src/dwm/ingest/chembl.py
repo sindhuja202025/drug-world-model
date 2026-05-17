@@ -5,7 +5,7 @@ from collections.abc import Iterator
 from typing import Any
 
 import httpx
-from tenacity import retry, stop_after_attempt, wait_exponential
+from tenacity import retry, retry_if_exception, stop_after_attempt, wait_exponential
 
 from dwm.schemas import Assay
 
@@ -16,7 +16,17 @@ _BINDING_TYPES = {"IC50", "Ki", "Kd", "EC50"}
 _NM_UNITS = {"nM"}
 
 
-@retry(stop=stop_after_attempt(4), wait=wait_exponential(multiplier=1, min=2, max=20))
+def _is_retriable(exc: BaseException) -> bool:
+    # Skip retries on VCR's "no matching cassette" — that's a test-time
+    # configuration error, not a transient network issue.
+    return type(exc).__name__ != "CannotOverwriteExistingCassetteException"
+
+
+@retry(
+    stop=stop_after_attempt(4),
+    wait=wait_exponential(multiplier=1, min=2, max=20),
+    retry=retry_if_exception(_is_retriable),
+)
 def _get_page(client: httpx.Client, url: str, params: dict[str, Any]) -> dict[str, Any]:
     r = client.get(url, params=params, timeout=60.0)
     r.raise_for_status()
