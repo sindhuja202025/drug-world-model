@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from typing import Any
 
 import pytest
 import vcr as vcrpy
@@ -11,9 +12,8 @@ def cassette_dir() -> Path:
     return Path(__file__).parent / "cassettes"
 
 
-def _vcr_before_record_response(response):
+def _vcr_before_record_response(response: dict[str, Any]) -> dict[str, Any]:
     """Filter out large/unnecessary headers before recording."""
-    # Keep only essential response headers
     response["headers"] = {
         k: v
         for k, v in response["headers"].items()

@@ -15,22 +15,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install uv
-        uses: astral-sh/setup-uv@v3
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Install
-        run: uv sync --extra dev
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          enable-cache: false
 
-      - name: Ruff
-        run: uv run ruff check src tests
+      - name: Install System Prerequisites
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y openbabel libboost-all-dev
 
-      - name: Format check
+      - name: Install Complete Project Environment
+        run: uv sync --extra docking --extra dev
+
+      - name: Ruff Format Check
         run: uv run ruff format --check src tests
 
-      - name: Mypy
-        run: uv run mypy src
+      - name: Ruff Linter Check
+        run: uv run ruff check src tests
 
-      - name: Tests
+      - name: Mypy Typecheck
+        run: uv run --all-groups mypy src tests
+
+      - name: Run Tests
         run: uv run pytest -q

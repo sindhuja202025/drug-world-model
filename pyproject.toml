@@ -17,9 +17,14 @@ dependencies = [
     "tenacity>=8.4",
     "rdkit>=2024.3.3",
     "biopython>=1.83",
+    "numpy>=1.26.0",
 ]
 
 [project.optional-dependencies]
+docking = [
+    "vina>=1.2.5",
+    "meeko>=0.5.0",
+]
 dev = [
     "pytest>=8.2",
     "pytest-vcr>=1.0",
@@ -67,9 +72,25 @@ explicit_package_bases = true
 namespace_packages = true
 
 [[tool.mypy.overrides]]
-module = ["rdkit.*", "Bio.*", "vcr.*", "polars.*"]
+module = "rdkit.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "Bio.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "vcr.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "polars.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "vina.*"
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-ra --strict-markers"
+addopts = "-ra --strict-markers"# force pipeline trigger
