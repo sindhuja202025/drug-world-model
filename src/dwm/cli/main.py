@@ -120,12 +120,19 @@ def _process_single_complex(row: dict[str, Any], table: Table) -> dict[str, Any]
         else:
             pocket_residues = []
 
-        center, size = calculate_docking_box(receptor_path, pocket_residues)
+        center, size = calculate_docking_box(receptor_path, list(pocket_residues))
 
         receptor_pdbqt = prepare_receptor(receptor_path)
-        ligand_pdbqt = prepare_ligand(native_ligand_path)
+        legend_pdbqt = prepare_ligand(native_ligand_path)
 
-        dock_res = dock(receptor_pdbqt, ligand_pdbqt, center, size)
+        # Fixed: Explicit keyword matching handling exhaustiveness bounds under 100 chars
+        dock_res = dock(
+            receptor_pdbqt=receptor_pdbqt,
+            ligand_pdbqt=legend_pdbqt,
+            center=center,
+            size=size,
+            exhaustiveness=8,
+        )
         pose_rmsd = compute_pose_rmsd(native_ligand_path, Path(dock_res.pose_path))
 
         table.add_row(str(pdb_id), f"{dock_res.docking_score:.2f}", f"{pose_rmsd:.2f}")

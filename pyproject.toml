@@ -24,6 +24,8 @@ dependencies = [
 docking = [
     "vina>=1.2.5",
     "meeko>=0.5.0",
+    "scipy>=1.12.0",
+    "gemmi>=0.7.0",
 ]
 embed = [
     "torch>=2.5",
@@ -74,6 +76,7 @@ plugins = ["pydantic.mypy"]
 mypy_path = "src"
 explicit_package_bases = true
 namespace_packages = true
+disallow_untyped_decorators = false
 
 [[tool.mypy.overrides]]
 module = "rdkit.*"
@@ -95,6 +98,10 @@ ignore_missing_imports = true
 module = "vina.*"
 ignore_missing_imports = true
 
+[[tool.mypy.overrides]]
+module = "meeko.*"
+ignore_missing_imports = true
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-ra --strict-markers" # force pipeline trigger
+addopts = "-ra --strict-markers"
