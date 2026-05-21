@@ -54,6 +54,30 @@ for this target and the actual candidate — to direct chemist edits.
 - **Success metric**: ≥500 EGFR complexes with pose, affinity, activity, docking
   score, reproducible via `make data`.
 
+### Phase 0.5 — BioKG + graph embeddings + per-protein object store
+Three parallel tracks that close the data-spine → Protein-Digital-Twin gap:
+
+- **BioKG** (OpenTargets + STRING + Reactome) loaded into local parquet,
+  queryable via DuckDB SQL and Kuzu Cypher. Answers Disease → Target traversal.
+- **Graph embeddings** (metapath2vec / Node2Vec) over the BioKG so semantic
+  neighborhood queries ("proteins semantically near EGFR") replace strict BFS.
+- **Per-protein object store** on GCS — single bucket (`gs://dwm-data`),
+  per-protein prefixes (`proteins/<UniProt>/{structure,properties,interactions,
+  annotations}/...`). Staging CLI pulls AlphaFold + PDB + UniProt + Biopython
+  physchem + STRING + ChEMBL slices into the right keys. This is the input
+  surface for protein embeddings → Protein Digital Twin (Phase 1).
+
+GraphRAG over biomedical text is **deferred** to a later phase — its strength is
+unstructured-text → graph extraction, which we'll add once we have a paper
+corpus to index.
+
+**Anti-goals**: no model training, no generator, no LLM in the hot path.
+
+**Success metric**: three intern PRs land, each adding one verifiable capability:
+(1) `dwm biokg query` returning ranked targets for a disease EFO ID;
+(2) `dwm embed nearest P00533` returning ErbB-family neighbors in the top 20;
+(3) `dwm protein stage P00533` materializing the canonical object tree on GCS.
+
 ### Phase 1 — v1 critic
 Multi-task regressor over the schema. Predicts pIC50, docking pose RMSD class,
 synthesizability bucket, basic ADMET (hERG, CYP3A4, solubility) from

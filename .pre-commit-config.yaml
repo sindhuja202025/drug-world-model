@@ -25,5 +25,6 @@ repos:
         additional_dependencies:
           - pydantic>=2.7
           - types-requests
-        args: [--strict, src]
+          - numpy
+        args: [--strict]
         files: ^src/

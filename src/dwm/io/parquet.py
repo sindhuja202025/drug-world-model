@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from pathlib import Path
-from typing import TypeVar
+from typing import Any, TypeVar
 
 import polars as pl
 from pydantic import BaseModel
@@ -22,6 +22,7 @@ def write_models(rows: Sequence[BaseModel], path: Path | str) -> Path:
     return p
 
 
-def read_models(path: Path | str, model: type[T]) -> list[T]:
+def read_models[T](path: Path | str, model: type[T]) -> list[T]:
     df = pl.read_parquet(path)
-    return [model.model_validate(row) for row in df.to_dicts()]
+    callable_model: Any = model
+    return [callable_model.model_validate(row) for row in df.to_dicts()]
