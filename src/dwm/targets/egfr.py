@@ -19,7 +19,7 @@ EGFR = TargetSpec(
     uniprot_id="P00533",
     chembl_id="CHEMBL203",
     organism_taxid=9606,
-    canonical_pdb_ids=("1M17", "2ITY", "3W2S", "4ZAU", "5UG9"),
+    canonical_pdb_ids=("1xkk", "3ug2", "4rj8", "5cap", "5caq", "5cas", "5cau", "5c8n", "5hcy"),
     pocket_residues=(
         718,
         719,

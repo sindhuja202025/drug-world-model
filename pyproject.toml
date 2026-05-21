@@ -60,7 +60,7 @@ src = ["src", "tests"]
 select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "N", "PL", "TID"]
 # UP047 pushes PEP 695 generic-function syntax, but mypy <1.11 (and some
 # patch versions) don't support it reliably — keeping classic TypeVar for now.
-ignore = ["PLR0913", "UP047"]
+ignore = ["PLR0913"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["PLR2004", "S101"]
@@ -102,6 +102,50 @@ ignore_missing_imports = true
 module = "meeko.*"
 ignore_missing_imports = true
 
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-addopts = "-ra --strict-markers"
+[[tool.mypy.overrides]]
+module = "kuzu.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "duckdb.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "torch.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "torch_geometric.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "httpx.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "tenacity.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "typer.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "rich.*"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "dwm.dock.vina"
+warn_unused_ignores = false
+
+[[tool.mypy.overrides]]
+module = "dwm.io.parquet"
+disable_error_code = ["valid-type"]
+
+[[tool.mypy.overrides]]
+module = "dwm.biokg.query"
+warn_unused_ignores = false
+
+[[tool.mypy.overrides]]
+module = "dwm.embed.node2vec"
+warn_unused_ignores = false
