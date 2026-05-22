@@ -34,7 +34,6 @@ from torch_geometric.nn import MetaPath2Vec  # type: ignore[import-not-found]
 # Constants
 # ---------------------------------------------------------------------------
 
-MIN_METAPATH_LENGTH: Final = 2
 TORCH_VERSION: Final = "2.5.1"
 TORCH_GEOMETRIC_VERSION: Final = "2.7.0"
 DEFAULT_DIM: Final = 128
@@ -81,59 +80,6 @@ def _load_parquets(
     targets = _read("opentargets_targets.parquet")
     ppi = _read("string_ppi.parquet")
     pathways = _read("reactome_pathways.parquet")
-    return associations, targets, ppi, pathways
-
-
-def _load_unified_parquet(
-    parquet_path: Path,
-) -> tuple[pl.DataFrame, pl.DataFrame, pl.DataFrame, pl.DataFrame]:
-    """Load a unified edges parquet (single file with source/target/relation columns).
-
-    Used by tests that pass a single fixture parquet instead of a biokg_root directory.
-    Columns: source_id, source_type, target_id, target_type, relation.
-    """
-    df = pl.read_parquet(parquet_path)
-
-    # TARGETS: disease → protein
-    associations = df.filter(pl.col("relation") == "targets").select(
-        pl.col("target_id").alias("target_ensembl_id"),
-        pl.col("source_id").alias("disease_efo_id"),
-        pl.lit(1.0).alias("evidence_score"),
-    )
-
-    # targets metadata (ENSG → UniProt mapping — identity here since IDs are already UniProt)
-    protein_ids = (
-        pl.concat(
-            [
-                df.filter(pl.col("source_type") == "protein")["source_id"],
-                df.filter(pl.col("target_type") == "protein")["target_id"],
-            ]
-        )
-        .unique()
-        .to_frame("uniprot_id")
-    )
-    targets = protein_ids.with_columns(
-        pl.col("uniprot_id").alias("target_ensembl_id"),
-        pl.col("uniprot_id"),
-        pl.lit("").alias("symbol"),
-    ).select("target_ensembl_id", "uniprot_id", "symbol")
-
-    # INTERACTS_WITH: protein ↔ protein
-    ppi = df.filter(pl.col("relation") == "interacts_with").select(
-        pl.col("source_id").alias("protein_a_uniprot_id"),
-        pl.col("target_id").alias("protein_b_uniprot_id"),
-        pl.lit(900).alias("combined_score"),
-    )
-
-    # IN_PATHWAY: protein → pathway
-    pathways = df.filter(pl.col("relation").is_in(["belongs_to", "in_pathway"])).select(
-        pl.col("source_id").alias("uniprot_id"),
-        pl.col("target_id").alias("reactome_id"),
-        pl.lit("fixture_pathway").alias("pathway_name"),
-        pl.lit("IEA").alias("evidence_code"),
-        pl.lit("Homo sapiens").alias("species"),
-    )
-
     return associations, targets, ppi, pathways
 
 
@@ -247,36 +193,23 @@ def train_embeddings(
     epochs: int = DEFAULT_EPOCHS,
 ) -> Path:
     """Train metapath2vec embeddings over the BioKG macro-loop."""
-    # detect unified parquet vs directory of parquets
-    if biokg_root.is_file():
-        associations, targets, ppi, pathways = _load_unified_parquet(biokg_root)
-    else:
-        associations, targets, ppi, pathways = _load_parquets(biokg_root)
+    associations, targets, ppi, pathways = _load_parquets(biokg_root)
     edge_index_dict, node_id_map = _build_hetero_data(associations, targets, ppi, pathways)
 
     if not edge_index_dict:
         raise ValueError("No valid relationships loaded from BioKG schemas.")
 
-    # for edge_type in METAPATH_LOOP:
-    #     if edge_type not in edge_index_dict:
-    #         raise ValueError(f"Missing required edge layout {edge_type} for training loop.")
+    for edge_type in METAPATH_LOOP:
+        if edge_type not in edge_index_dict:
+            raise ValueError(f"Missing required edge layout {edge_type} for training loop.")
 
     num_nodes_dict = {k: len(v) for k, v in node_id_map.items()}
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    # build metapath from available edges
-    available_metapath = [edge for edge in METAPATH_LOOP if edge in edge_index_dict]
-
-    if len(available_metapath) < MIN_METAPATH_LENGTH:
-        # fallback to just protein-protein if that's all we have
-        if ("protein", "interacts_with", "protein") in edge_index_dict:
-            available_metapath = [("protein", "interacts_with", "protein")]
-        else:
-            raise ValueError("Not enough edges to build any metapath.")
 
     model = MetaPath2Vec(
         edge_index_dict=edge_index_dict,
         embedding_dim=dim,
-        metapath=available_metapath,
+        metapath=METAPATH_LOOP,
         walk_length=walk_length,
         context_size=context,
         walks_per_node=walks_per_node,
