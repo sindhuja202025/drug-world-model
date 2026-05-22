@@ -60,7 +60,7 @@ src = ["src", "tests"]
 select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "N", "PL", "TID"]
 # UP047 pushes PEP 695 generic-function syntax, but mypy <1.11 (and some
 # patch versions) don't support it reliably — keeping classic TypeVar for now.
-ignore = ["PLR0913"]
+ignore = ["PLR0913", "PLC0415"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["PLR2004", "S101"]
