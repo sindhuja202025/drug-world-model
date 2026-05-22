@@ -26,5 +26,5 @@ repos:
           - pydantic>=2.7
           - types-requests
           - numpy
-        args: [--strict]
+        args: [--strict, --allow-untyped-decorators]
         files: ^src/

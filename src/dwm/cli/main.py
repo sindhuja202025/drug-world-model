@@ -9,15 +9,6 @@ import typer
 from rich.console import Console
 from rich.table import Table
 
-from dwm.biokg import loader as biokg_loader
-from dwm.biokg import query as biokg_query_mod
-from dwm.dock.vina import (
-    calculate_docking_box,
-    compute_pose_rmsd,
-    dock,
-    prepare_ligand,
-    prepare_receptor,
-)
 from dwm.ingest import chembl as chembl_ingest
 from dwm.io.parquet import write_models
 from dwm.targets import EGFR
@@ -100,7 +91,56 @@ def ingest_chembl(
     console.print(f"Wrote [green]{path}[/green]")
 
 
+@ingest_app.command("pdbbind")
+def ingest_pdbbind(
+    root: Path = typer.Option(
+        Path("data/raw/pdbbind/refined-set"),
+        "--root",
+        "-r",
+        help="Root of the extracted PDBbind refined-set.",
+    ),
+    target: str = typer.Option(
+        EGFR.uniprot_id,
+        "--target",
+        "-t",
+        help="UniProt accession of the target (default: EGFR P00533).",
+    ),
+    out: Path = typer.Option(
+        Path("data/raw/egfr_pdbbind.parquet"),
+        "--out",
+        "-o",
+        help="Output parquet path.",
+    ),
+) -> None:
+    """Ingest PDBbind refined-set complexes for a target into a parquet."""
+    from dwm.ingest import pdbbind as pdbbind_ingest
+    from dwm.targets import EGFR as _EGFR
+
+    pdb_ids = _EGFR.canonical_pdb_ids if target == EGFR.uniprot_id else None
+
+    console.print(f"Parsing PDBbind refined-set at [cyan]{root}[/cyan]…")
+    complexes = pdbbind_ingest.build_complexes_from_refined_set(
+        root,
+        target,
+        pdb_ids=pdb_ids,
+    )
+    console.print(f"Found [green]{len(complexes)}[/green] complexes for {target}.")
+    if not complexes:
+        raise typer.Exit(code=1)
+
+    path = write_models(complexes, out)
+    console.print(f"Wrote [green]{path}[/green]")
+
+
 def _process_single_complex(row: dict[str, Any], table: Table) -> dict[str, Any] | None:
+    from dwm.dock.vina import (
+        calculate_docking_box,
+        compute_pose_rmsd,
+        dock,
+        prepare_ligand,
+        prepare_receptor,
+    )
+
     """Helper function to process a single complex row to satisfy code statement limits."""
     pdb_id = row.get("pdb_id")
     try:
@@ -115,7 +155,7 @@ def _process_single_complex(row: dict[str, Any], table: Table) -> dict[str, Any]
         native_ligand_path = Path(str(lig_val))
 
         raw_pocket: Any = row.get("pocket_residues")
-        if isinstance(raw_pocket, (list, tuple, set)):
+        if isinstance(raw_pocket, (list | tuple | set)):
             pocket_residues: Iterable[int] = raw_pocket
         else:
             pocket_residues = []
@@ -244,6 +284,8 @@ def biokg_load(
         help="Local OpenTargets dump root (required when source=opentargets).",
     ),
 ) -> None:
+    from dwm.biokg import loader as biokg_loader
+
     """Load a BioKG source into normalized parquet under ``out``."""
     src = source.lower()
     if src == "opentargets":
@@ -275,6 +317,8 @@ def biokg_build(
     biokg_root: Path = typer.Option(Path("data/raw/biokg"), "--biokg-root"),
     kuzu_db: Path = typer.Option(Path("data/processed/biokg.kuzu"), "--kuzu-db"),
 ) -> None:
+    from dwm.biokg import query as biokg_query_mod
+
     """Materialize the Kuzu graph from parquet snapshots."""
     console.print(f"Building Kuzu graph at [cyan]{kuzu_db}[/cyan] from [cyan]{biokg_root}[/cyan]…")
     biokg_query_mod.build_kuzu_graph(biokg_root, kuzu_db)
@@ -289,6 +333,8 @@ def biokg_query_disease_to_targets(
     min_evidence: float = typer.Option(0.5, "--min-evidence"),
     limit: int = typer.Option(20, "--limit"),
 ) -> None:
+    from dwm.biokg import query as biokg_query_mod
+
     """Return proteins targeted by the given disease (ranked)."""
     hits = biokg_query_mod.disease_to_targets(
         efo_id,
@@ -316,7 +362,7 @@ def embed_train(
 ) -> None:
     """Train MetaPath2Vec embeddings using a unified relationship edge Parquet."""
     try:
-        from dwm.embed.node2vec import train_embeddings  # noqa: PLC0415
+        from dwm.embed.node2vec import train_embeddings
     except ImportError as err:
         console.print(
             "[bold red]Error:[/bold red] PyTorch embedding dependencies missing. "
@@ -371,8 +417,8 @@ def embed_nearest(
 ) -> None:
     """Query the latent space to find the top nearest semantic neighbors using Cosine Similarity."""
     try:
-        import numpy as np  # noqa: PLC0415
-        import polars as pl  # noqa: PLC0415
+        import numpy as np
+        import polars as pl
     except ImportError as err:
         console.print("[bold red]Error:[/bold red] Required base dependencies are missing.")
         raise typer.Exit(code=1) from err
