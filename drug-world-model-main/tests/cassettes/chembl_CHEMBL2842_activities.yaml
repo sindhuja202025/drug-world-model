@@ -1,0 +1,910 @@
+interactions:
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - www.ebi.ac.uk
+      User-Agent:
+      - drug-world-model/0.1 (https://github.com/ravimeduri76/drug-world-model)
+    method: GET
+    uri: https://www.ebi.ac.uk/chembl/api/data/activity.json?target_chembl_id=CHEMBL2842&limit=50&offset=0
+  response:
+    body:
+      string: '{"activities": [{"action_type": null, "activity_comment": null, "activity_id":
+        72611, "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "CCOC(=O)C1CCC(=O)C=C1C", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL84047", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL84047", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150114, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "410000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "0.41"}, {"action_type": null, "activity_comment": null, "activity_id": 73678,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-n2ccnc2)cc1", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL275066", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL275066", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 150108, "relation": ">", "src_id": 1, "standard_flag": 1, "standard_relation":
+        ">", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "10.0"}, {"action_type": null, "activity_comment": null, "activity_id": 74664,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1cncc(-c2nc3ccccc3[nH]2)c1", "data_validity_comment":
+        "Outside typical range", "data_validity_description": "Values for this activity
+        type are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL83103", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL83103", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150117, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "410000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "0.41"}, {"action_type": null, "activity_comment": null, "activity_id": 78048,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-c2c[nH]cn2)cc1", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL14145", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL14145", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150110, "relation": ">", "src_id": 1, "standard_flag": 1, "standard_relation":
+        ">", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "10.0"}, {"action_type": null, "activity_comment": null, "activity_id": 80391,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "Cc1cc(=O)oc2ccc(O)cc12", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL12626", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL12626", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150119, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "760000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "0.76"}, {"action_type": null, "activity_comment": null, "activity_id": 82597,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "O=S(=O)(NC1CCCCC1)c1ccccc1", "data_validity_comment":
+        "Outside typical range", "data_validity_description": "Values for this activity
+        type are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL313965", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL313965", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 150103, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "500000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "0.5"}, {"action_type": null, "activity_comment": null, "activity_id": 83584,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "CCCCSC(=O)C1CC(=O)NC(=O)C1", "data_validity_comment":
+        "Outside typical range", "data_validity_description": "Values for this activity
+        type are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL313919", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL313919", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 150104, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "190000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "0.19"}, {"action_type": null, "activity_comment": null, "activity_id": 84576,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-c2cc[nH]n2)cc1", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL38876", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL38876", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150113, "relation": ">", "src_id": 1, "standard_flag": 1, "standard_relation":
+        ">", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "10.0"}, {"action_type": null, "activity_comment": null, "activity_id": 85670,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-c2nc3ccccc3[nH]2)nc1", "data_validity_comment":
+        null, "data_validity_description": null, "document_chembl_id": "CHEMBL1132290",
+        "document_journal": "J Med Chem", "document_year": 1999, "ligand_efficiency":
+        {"bei": "21.63", "le": "0.38", "lle": "1.60", "sei": "10.16"}, "molecule_chembl_id":
+        "CHEMBL72683", "molecule_pref_name": null, "parent_molecule_chembl_id": "CHEMBL72683",
+        "pchembl_value": "4.22", "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 150102, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "60000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "0.06"}, {"action_type": null, "activity_comment": null, "activity_id": 89581,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-c2ncc[nH]2)cc1", "data_validity_comment": null,
+        "data_validity_description": null, "document_chembl_id": "CHEMBL1132290",
+        "document_journal": "J Med Chem", "document_year": 1999, "ligand_efficiency":
+        {"bei": "27.74", "le": "0.50", "lle": "1.92", "sei": "13.95"}, "molecule_chembl_id":
+        "CHEMBL14189", "molecule_pref_name": "2-PHENYLIMIDAZOLE", "parent_molecule_chembl_id":
+        "CHEMBL14189", "pchembl_value": "4.00", "potential_duplicate": 0, "qudt_units":
+        "http://www.openphacts.org/units/Nanomolar", "record_id": 150120, "relation":
+        "=", "src_id": 1, "standard_flag": 1, "standard_relation": "=", "standard_text_value":
+        null, "standard_type": "Kd", "standard_units": "nM", "standard_upper_value":
+        null, "standard_value": "100000.0", "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Kd", "units":
+        "mM", "uo_units": "UO_0000065", "upper_value": null, "value": "0.1"}, {"action_type":
+        null, "activity_comment": null, "activity_id": 90619, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL679966", "assay_description": "Dissociation
+        constant when binding to FK506 binding protein (FKBP).", "assay_type": "B",
+        "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "CCN(CC)c1ccc2c(C)cc(=O)oc2c1", "data_validity_comment":
+        "Outside typical range", "data_validity_description": "Values for this activity
+        type are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL315348", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL315348", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 150118, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "130000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "0.13"}, {"action_type": null, "activity_comment": null, "activity_id": 90620,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "Cc1cc(=O)oc2cc(O)c(O)cc12", "data_validity_comment":
+        "Outside typical range", "data_validity_description": "Values for this activity
+        type are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL313244", "molecule_pref_name":
+        "4-METHYLESCULETIN", "parent_molecule_chembl_id": "CHEMBL313244", "pchembl_value":
+        null, "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 150116, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "1500000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "1.5"}, {"action_type": null, "activity_comment": null, "activity_id": 90621,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-c2nn[nH]n2)nc1", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL80094", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL80094", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150106, "relation": ">", "src_id": 1, "standard_flag": 1, "standard_relation":
+        ">", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "10.0"}, {"action_type": null, "activity_comment": null, "activity_id": 93645,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-c2ccno2)cc1", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL81948", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL81948", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150111, "relation": ">", "src_id": 1, "standard_flag": 1, "standard_relation":
+        ">", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "10.0"}, {"action_type": null, "activity_comment": null, "activity_id": 96648,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-n2cccc2)cc1", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL84459", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL84459", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150109, "relation": ">", "src_id": 1, "standard_flag": 1, "standard_relation":
+        ">", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "10.0"}, {"action_type": null, "activity_comment": null, "activity_id": 99557,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "O=S(=O)(Nc1ccccc1)c1ccccc1", "data_validity_comment":
+        "Outside typical range", "data_validity_description": "Values for this activity
+        type are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL83148", "molecule_pref_name":
+        "PHENYL(PHENYLSULFONYL)AMINE", "parent_molecule_chembl_id": "CHEMBL83148",
+        "pchembl_value": null, "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 150115, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "1000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "1.0"}, {"action_type": null, "activity_comment": null, "activity_id": 100543,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-c2nc[nH]n2)cc1", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL85443", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL85443", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150105, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "4000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "4.0"}, {"action_type": null, "activity_comment": null, "activity_id": 101625,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-n2cccn2)cc1", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL316415", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL316415", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 150112, "relation": ">", "src_id": 1, "standard_flag": 1, "standard_relation":
+        ">", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "10.0"}, {"action_type": null, "activity_comment": null, "activity_id": 103600,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL679966", "assay_description":
+        "Dissociation constant when binding to FK506 binding protein (FKBP).", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000034", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "c1ccc(-c2nnn[nH]2)cc1", "data_validity_comment": "Outside
+        typical range", "data_validity_description": "Values for this activity type
+        are unusually large/small, so may not be accurate", "document_chembl_id":
+        "CHEMBL1132290", "document_journal": "J Med Chem", "document_year": 1999,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL39261", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL39261", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        150107, "relation": ">", "src_id": 1, "standard_flag": 1, "standard_relation":
+        ">", "standard_text_value": null, "standard_type": "Kd", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Kd", "units": "mM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "10.0"}, {"action_type": null, "activity_comment": "Not Determined", "activity_id":
+        865591, "activity_properties": [], "assay_chembl_id": "CHEMBL682172", "assay_description":
+        "The inhibitory activity by using FK506 binding protein 12 SPA binding assay;
+        Not determined", "assay_type": "B", "assay_variant_accession": null, "assay_variant_mutation":
+        null, "bao_endpoint": "BAO_0000179", "bao_format": "BAO_0000357", "bao_label":
+        "single protein format", "canonical_smiles": "CC(CN1CCCCC1)OC(=O)C1CCCCN1C(=O)C(=O)c1ccccc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL6891", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL6891", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": null, "record_id": 1157, "relation": null, "src_id": 1, "standard_flag":
+        0, "standard_relation": null, "standard_text_value": null, "standard_type":
+        "Log IC50", "standard_units": null, "standard_upper_value": null, "standard_value":
+        null, "target_chembl_id": "CHEMBL2842", "target_organism": "Homo sapiens",
+        "target_pref_name": "Serine/threonine-protein kinase mTOR", "target_tax_id":
+        "9606", "text_value": null, "toid": null, "type": "Log IC50", "units": null,
+        "uo_units": null, "upper_value": null, "value": null}, {"action_type": null,
+        "activity_comment": null, "activity_id": 866953, "activity_properties": [],
+        "assay_chembl_id": "CHEMBL682171", "assay_description": "The inhibitory activity
+        by using FK506 binding protein 12 SPA binding assay.", "assay_type": "B",
+        "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "CC(CN1CCCCC1)OC(=O)[C@@H]1CCCN1C(=O)C(=O)C(C)(C)C", "data_validity_comment":
+        null, "data_validity_description": null, "document_chembl_id": "CHEMBL1132865",
+        "document_journal": "Bioorg Med Chem Lett", "document_year": 2000, "ligand_efficiency":
+        null, "molecule_chembl_id": "CHEMBL269775", "molecule_pref_name": null, "parent_molecule_chembl_id":
+        "CHEMBL269775", "pchembl_value": null, "potential_duplicate": 0, "qudt_units":
+        "http://www.openphacts.org/units/Nanomolar", "record_id": 1164, "relation":
+        "<", "src_id": 1, "standard_flag": 1, "standard_relation": "<", "standard_text_value":
+        null, "standard_type": "IC50", "standard_units": "nM", "standard_upper_value":
+        null, "standard_value": "10000.0", "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": "UO_0000065", "upper_value": null, "value": "-5.0"},
+        {"action_type": null, "activity_comment": null, "activity_id": 868131, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL682171", "assay_description": "The inhibitory
+        activity by using FK506 binding protein 12 SPA binding assay.", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "CC(CN1CCCCC1)OC(=O)[C@@H]1CCCN1C(=O)C(=O)c1ccccc1", "data_validity_comment":
+        null, "data_validity_description": null, "document_chembl_id": "CHEMBL1132865",
+        "document_journal": "Bioorg Med Chem Lett", "document_year": 2000, "ligand_efficiency":
+        null, "molecule_chembl_id": "CHEMBL6683", "molecule_pref_name": null, "parent_molecule_chembl_id":
+        "CHEMBL6683", "pchembl_value": null, "potential_duplicate": 0, "qudt_units":
+        "http://www.openphacts.org/units/Nanomolar", "record_id": 1169, "relation":
+        "<", "src_id": 1, "standard_flag": 1, "standard_relation": "<", "standard_text_value":
+        null, "standard_type": "IC50", "standard_units": "nM", "standard_upper_value":
+        null, "standard_value": "10000.0", "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": "UO_0000065", "upper_value": null, "value": "-5.0"},
+        {"action_type": null, "activity_comment": null, "activity_id": 873239, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL682171", "assay_description": "The inhibitory
+        activity by using FK506 binding protein 12 SPA binding assay.", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "CC(C)CC(=O)C(=O)N1CCC[C@H]1C(=O)OCCCc1cccnc1", "data_validity_comment":
+        null, "data_validity_description": null, "document_chembl_id": "CHEMBL1132865",
+        "document_journal": "Bioorg Med Chem Lett", "document_year": 2000, "ligand_efficiency":
+        null, "molecule_chembl_id": "CHEMBL7237", "molecule_pref_name": null, "parent_molecule_chembl_id":
+        "CHEMBL7237", "pchembl_value": null, "potential_duplicate": 0, "qudt_units":
+        "http://www.openphacts.org/units/Nanomolar", "record_id": 1153, "relation":
+        "<", "src_id": 1, "standard_flag": 1, "standard_relation": "<", "standard_text_value":
+        null, "standard_type": "IC50", "standard_units": "nM", "standard_upper_value":
+        null, "standard_value": "10000.0", "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": "UO_0000065", "upper_value": null, "value": "-5.0"},
+        {"action_type": null, "activity_comment": null, "activity_id": 873240, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL677281", "assay_description": "The inhibitory
+        activity by using FK506 binding protein 12 SPA binding assay", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "C=CC[C@@H]1/C=C(\\C)C[C@H](C)C[C@H](OC)[C@H]2O[C@@](O)(C(=O)C(=O)N3CCCC[C@H]3C(=O)O[C@H](/C(C)=C/[C@@H]3CC[C@@H](O)[C@H](OC)C3)[C@H](C)[C@@H](O)CC1=O)[C@H](C)C[C@@H]2OC",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": {"bei": "10.57", "le": "0.20", "lle": "3.86", "sei":
+        "4.77"}, "molecule_chembl_id": "CHEMBL269732", "molecule_pref_name": "TACROLIMUS
+        ANHYDROUS", "parent_molecule_chembl_id": "CHEMBL269732", "pchembl_value":
+        "8.50", "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 1166, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "3.162", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Log IC50", "units": null, "uo_units": "UO_0000065", "upper_value": null,
+        "value": "-8.5"}, {"action_type": null, "activity_comment": null, "activity_id":
+        875431, "activity_properties": [], "assay_chembl_id": "CHEMBL682171", "assay_description":
+        "The inhibitory activity by using FK506 binding protein 12 SPA binding assay.",
+        "assay_type": "B", "assay_variant_accession": null, "assay_variant_mutation":
+        null, "bao_endpoint": "BAO_0000190", "bao_format": "BAO_0000357", "bao_label":
+        "single protein format", "canonical_smiles": "CC(C)CC(=O)C(=O)N1CCC[C@H]1C(=O)OCCS(=O)(=O)c1ccccc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL266660", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL266660", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 1151, "relation": "<", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "<", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Log IC50", "units": null, "uo_units": "UO_0000065", "upper_value": null,
+        "value": "-5.0"}, {"action_type": null, "activity_comment": "Not Determined",
+        "activity_id": 875432, "activity_properties": [], "assay_chembl_id": "CHEMBL682172",
+        "assay_description": "The inhibitory activity by using FK506 binding protein
+        12 SPA binding assay; Not determined", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000179", "bao_format":
+        "BAO_0000357", "bao_label": "single protein format", "canonical_smiles": "CC(C)CC(=O)C(=O)N1CCCCC1C(=O)OCCCc1cccnc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL268113", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL268113", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": null, "record_id": 1162, "relation":
+        null, "src_id": 1, "standard_flag": 0, "standard_relation": null, "standard_text_value":
+        null, "standard_type": "Log IC50", "standard_units": null, "standard_upper_value":
+        null, "standard_value": null, "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": null, "upper_value": null, "value": null}, {"action_type":
+        null, "activity_comment": "Not Determined", "activity_id": 875433, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL682172", "assay_description": "The inhibitory
+        activity by using FK506 binding protein 12 SPA binding assay; Not determined",
+        "assay_type": "B", "assay_variant_accession": null, "assay_variant_mutation":
+        null, "bao_endpoint": "BAO_0000179", "bao_format": "BAO_0000357", "bao_label":
+        "single protein format", "canonical_smiles": "CC(C)CC(=O)C(=O)N1CCCCC1C(=O)OC(C)CN1CCCCC1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL414016", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL414016", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": null, "record_id": 1156, "relation":
+        null, "src_id": 1, "standard_flag": 0, "standard_relation": null, "standard_text_value":
+        null, "standard_type": "Log IC50", "standard_units": null, "standard_upper_value":
+        null, "standard_value": null, "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": null, "upper_value": null, "value": null}, {"action_type":
+        null, "activity_comment": null, "activity_id": 878003, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL682171", "assay_description": "The inhibitory
+        activity by using FK506 binding protein 12 SPA binding assay.", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "O=C(C(=O)N1CCC[C@H]1C(=O)OCCCc1cccnc1)c1ccccc1", "data_validity_comment":
+        null, "data_validity_description": null, "document_chembl_id": "CHEMBL1132865",
+        "document_journal": "Bioorg Med Chem Lett", "document_year": 2000, "ligand_efficiency":
+        null, "molecule_chembl_id": "CHEMBL269154", "molecule_pref_name": null, "parent_molecule_chembl_id":
+        "CHEMBL269154", "pchembl_value": null, "potential_duplicate": 0, "qudt_units":
+        "http://www.openphacts.org/units/Nanomolar", "record_id": 1149, "relation":
+        "<", "src_id": 1, "standard_flag": 1, "standard_relation": "<", "standard_text_value":
+        null, "standard_type": "IC50", "standard_units": "nM", "standard_upper_value":
+        null, "standard_value": "10000.0", "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": "UO_0000065", "upper_value": null, "value": "-5.0"},
+        {"action_type": null, "activity_comment": "Not Determined", "activity_id":
+        879204, "activity_properties": [], "assay_chembl_id": "CHEMBL682172", "assay_description":
+        "The inhibitory activity by using FK506 binding protein 12 SPA binding assay;
+        Not determined", "assay_type": "B", "assay_variant_accession": null, "assay_variant_mutation":
+        null, "bao_endpoint": "BAO_0000179", "bao_format": "BAO_0000357", "bao_label":
+        "single protein format", "canonical_smiles": "O=C(C(=O)N1CCCCC1C(=O)OCCCc1cccnc1)c1ccccc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL6714", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL6714", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": null, "record_id": 1163, "relation": null, "src_id": 1, "standard_flag":
+        0, "standard_relation": null, "standard_text_value": null, "standard_type":
+        "Log IC50", "standard_units": null, "standard_upper_value": null, "standard_value":
+        null, "target_chembl_id": "CHEMBL2842", "target_organism": "Homo sapiens",
+        "target_pref_name": "Serine/threonine-protein kinase mTOR", "target_tax_id":
+        "9606", "text_value": null, "toid": null, "type": "Log IC50", "units": null,
+        "uo_units": null, "upper_value": null, "value": null}, {"action_type": null,
+        "activity_comment": null, "activity_id": 880504, "activity_properties": [],
+        "assay_chembl_id": "CHEMBL682171", "assay_description": "The inhibitory activity
+        by using FK506 binding protein 12 SPA binding assay.", "assay_type": "B",
+        "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "CC(C)(C)C(=O)C(=O)N1CCC[C@H]1C(=O)OCCS(=O)(=O)c1ccccc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL266941", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL266941", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 1154, "relation": "<", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "<", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Log IC50", "units": null, "uo_units": "UO_0000065", "upper_value": null,
+        "value": "-5.0"}, {"action_type": null, "activity_comment": null, "activity_id":
+        881846, "activity_properties": [], "assay_chembl_id": "CHEMBL677281", "assay_description":
+        "The inhibitory activity by using FK506 binding protein 12 SPA binding assay",
+        "assay_type": "B", "assay_variant_accession": null, "assay_variant_mutation":
+        null, "bao_endpoint": "BAO_0000190", "bao_format": "BAO_0000357", "bao_label":
+        "single protein format", "canonical_smiles": "CO[C@H]1C[C@@H]2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)C[C@@H]2CC[C@@H](O)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)/C=C/C=C/C=C/1C",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": {"bei": "9.25", "le": "0.18", "lle": "2.28", "sei":
+        "4.33"}, "molecule_chembl_id": "CHEMBL413", "molecule_pref_name": "SIROLIMUS",
+        "parent_molecule_chembl_id": "CHEMBL413", "pchembl_value": "8.46", "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        1165, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "3.467", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Log IC50", "units": null, "uo_units": "UO_0000065", "upper_value": null,
+        "value": "-8.46"}, {"action_type": null, "activity_comment": "Not Determined",
+        "activity_id": 882988, "activity_properties": [], "assay_chembl_id": "CHEMBL682172",
+        "assay_description": "The inhibitory activity by using FK506 binding protein
+        12 SPA binding assay; Not determined", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000179", "bao_format":
+        "BAO_0000357", "bao_label": "single protein format", "canonical_smiles": "CC(C)CC(=O)C(=O)N1CCCCC1C(=O)OCCS(=O)(=O)c1ccccc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL7131", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL7131", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": null, "record_id": 1159, "relation": null, "src_id": 1, "standard_flag":
+        0, "standard_relation": null, "standard_text_value": null, "standard_type":
+        "Log IC50", "standard_units": null, "standard_upper_value": null, "standard_value":
+        null, "target_chembl_id": "CHEMBL2842", "target_organism": "Homo sapiens",
+        "target_pref_name": "Serine/threonine-protein kinase mTOR", "target_tax_id":
+        "9606", "text_value": null, "toid": null, "type": "Log IC50", "units": null,
+        "uo_units": null, "upper_value": null, "value": null}, {"action_type": null,
+        "activity_comment": null, "activity_id": 885426, "activity_properties": [],
+        "assay_chembl_id": "CHEMBL682171", "assay_description": "The inhibitory activity
+        by using FK506 binding protein 12 SPA binding assay.", "assay_type": "B",
+        "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "CC(C)CC(=O)C(=O)N1CCC[C@H]1C(=O)OC(C)CN1CCCCC1", "data_validity_comment":
+        null, "data_validity_description": null, "document_chembl_id": "CHEMBL1132865",
+        "document_journal": "Bioorg Med Chem Lett", "document_year": 2000, "ligand_efficiency":
+        null, "molecule_chembl_id": "CHEMBL6833", "molecule_pref_name": null, "parent_molecule_chembl_id":
+        "CHEMBL6833", "pchembl_value": null, "potential_duplicate": 0, "qudt_units":
+        "http://www.openphacts.org/units/Nanomolar", "record_id": 1155, "relation":
+        "<", "src_id": 1, "standard_flag": 1, "standard_relation": "<", "standard_text_value":
+        null, "standard_type": "IC50", "standard_units": "nM", "standard_upper_value":
+        null, "standard_value": "10000.0", "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": "UO_0000065", "upper_value": null, "value": "-5.0"},
+        {"action_type": null, "activity_comment": null, "activity_id": 886875, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL682171", "assay_description": "The inhibitory
+        activity by using FK506 binding protein 12 SPA binding assay.", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "CC(C)(C)C(=O)C(=O)N1CCC[C@H]1C(=O)OCCCc1cccnc1", "data_validity_comment":
+        null, "data_validity_description": null, "document_chembl_id": "CHEMBL1132865",
+        "document_journal": "Bioorg Med Chem Lett", "document_year": 2000, "ligand_efficiency":
+        null, "molecule_chembl_id": "CHEMBL6449", "molecule_pref_name": null, "parent_molecule_chembl_id":
+        "CHEMBL6449", "pchembl_value": null, "potential_duplicate": 0, "qudt_units":
+        "http://www.openphacts.org/units/Nanomolar", "record_id": 1152, "relation":
+        "<", "src_id": 1, "standard_flag": 1, "standard_relation": "<", "standard_text_value":
+        null, "standard_type": "IC50", "standard_units": "nM", "standard_upper_value":
+        null, "standard_value": "10000.0", "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": "UO_0000065", "upper_value": null, "value": "-5.0"},
+        {"action_type": null, "activity_comment": "Not Determined", "activity_id":
+        886876, "activity_properties": [], "assay_chembl_id": "CHEMBL682172", "assay_description":
+        "The inhibitory activity by using FK506 binding protein 12 SPA binding assay;
+        Not determined", "assay_type": "B", "assay_variant_accession": null, "assay_variant_mutation":
+        null, "bao_endpoint": "BAO_0000179", "bao_format": "BAO_0000357", "bao_label":
+        "single protein format", "canonical_smiles": "CC(C)(C)C(=O)C(=O)N1CCCCC1C(=O)OCCCc1cccnc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL6740", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL6740", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": null, "record_id": 1161, "relation": null, "src_id": 1, "standard_flag":
+        0, "standard_relation": null, "standard_text_value": null, "standard_type":
+        "Log IC50", "standard_units": null, "standard_upper_value": null, "standard_value":
+        null, "target_chembl_id": "CHEMBL2842", "target_organism": "Homo sapiens",
+        "target_pref_name": "Serine/threonine-protein kinase mTOR", "target_tax_id":
+        "9606", "text_value": null, "toid": null, "type": "Log IC50", "units": null,
+        "uo_units": null, "upper_value": null, "value": null}, {"action_type": null,
+        "activity_comment": "Not Determined", "activity_id": 887912, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL682172", "assay_description": "The inhibitory
+        activity by using FK506 binding protein 12 SPA binding assay; Not determined",
+        "assay_type": "B", "assay_variant_accession": null, "assay_variant_mutation":
+        null, "bao_endpoint": "BAO_0000179", "bao_format": "BAO_0000357", "bao_label":
+        "single protein format", "canonical_smiles": "CC(C)(C)C(=O)C(=O)N1CCCCC1C(=O)OCCS(=O)(=O)c1ccccc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL266129", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL266129", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": null, "record_id": 1158, "relation":
+        null, "src_id": 1, "standard_flag": 0, "standard_relation": null, "standard_text_value":
+        null, "standard_type": "Log IC50", "standard_units": null, "standard_upper_value":
+        null, "standard_value": null, "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": null, "upper_value": null, "value": null}, {"action_type":
+        null, "activity_comment": "Not Determined", "activity_id": 889109, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL682172", "assay_description": "The inhibitory
+        activity by using FK506 binding protein 12 SPA binding assay; Not determined",
+        "assay_type": "B", "assay_variant_accession": null, "assay_variant_mutation":
+        null, "bao_endpoint": "BAO_0000179", "bao_format": "BAO_0000357", "bao_label":
+        "single protein format", "canonical_smiles": "CC(CN1CCCCC1)OC(=O)C1CCCCN1C(=O)C(=O)C(C)(C)C",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL266301", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL266301", "pchembl_value": null,
+        "potential_duplicate": 0, "qudt_units": null, "record_id": 1168, "relation":
+        null, "src_id": 1, "standard_flag": 0, "standard_relation": null, "standard_text_value":
+        null, "standard_type": "Log IC50", "standard_units": null, "standard_upper_value":
+        null, "standard_value": null, "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "Log IC50",
+        "units": null, "uo_units": null, "upper_value": null, "value": null}, {"action_type":
+        null, "activity_comment": null, "activity_id": 898575, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL682171", "assay_description": "The inhibitory
+        activity by using FK506 binding protein 12 SPA binding assay.", "assay_type":
+        "B", "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000357", "bao_label": "single protein format",
+        "canonical_smiles": "O=C(C(=O)N1CCC[C@H]1C(=O)OCCS(=O)(=O)c1ccccc1)c1ccccc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL6809", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL6809", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        1150, "relation": "<", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "<", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "10000.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Log IC50", "units": null, "uo_units": "UO_0000065", "upper_value": null,
+        "value": "-5.0"}, {"action_type": null, "activity_comment": null, "activity_id":
+        899875, "activity_properties": [], "assay_chembl_id": "CHEMBL677281", "assay_description":
+        "The inhibitory activity by using FK506 binding protein 12 SPA binding assay",
+        "assay_type": "B", "assay_variant_accession": null, "assay_variant_mutation":
+        null, "bao_endpoint": "BAO_0000190", "bao_format": "BAO_0000357", "bao_label":
+        "single protein format", "canonical_smiles": "CCC(C)(C)C(=O)C(=O)N1CCC[C@H]1C(=O)OCCCc1cccnc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": {"bei": "12.98", "le": "0.25", "lle": "2.13", "sei":
+        "6.11"}, "molecule_chembl_id": "CHEMBL6367", "molecule_pref_name": "GPI-1046",
+        "parent_molecule_chembl_id": "CHEMBL6367", "pchembl_value": "4.68", "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        1167, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "20892.96", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "Log IC50", "units": null, "uo_units": "UO_0000065", "upper_value": null,
+        "value": "-4.68"}, {"action_type": null, "activity_comment": "Not Determined",
+        "activity_id": 901055, "activity_properties": [], "assay_chembl_id": "CHEMBL682172",
+        "assay_description": "The inhibitory activity by using FK506 binding protein
+        12 SPA binding assay; Not determined", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000179", "bao_format":
+        "BAO_0000357", "bao_label": "single protein format", "canonical_smiles": "O=C(C(=O)N1CCCCC1C(=O)OCCS(=O)(=O)c1ccccc1)c1ccccc1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1132865", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2000, "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL6699", "molecule_pref_name":
+        null, "parent_molecule_chembl_id": "CHEMBL6699", "pchembl_value": null, "potential_duplicate":
+        0, "qudt_units": null, "record_id": 1160, "relation": null, "src_id": 1, "standard_flag":
+        0, "standard_relation": null, "standard_text_value": null, "standard_type":
+        "Log IC50", "standard_units": null, "standard_upper_value": null, "standard_value":
+        null, "target_chembl_id": "CHEMBL2842", "target_organism": "Homo sapiens",
+        "target_pref_name": "Serine/threonine-protein kinase mTOR", "target_tax_id":
+        "9606", "text_value": null, "toid": null, "type": "Log IC50", "units": null,
+        "uo_units": null, "upper_value": null, "value": null}, {"action_type": null,
+        "activity_comment": null, "activity_id": 1410291, "activity_properties": [],
+        "assay_chembl_id": "CHEMBL830918", "assay_description": "Inhibition of mTOR
+        protein isolated from HeLa cells", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000190", "bao_format":
+        "BAO_0000219", "bao_label": "cell-based format", "canonical_smiles": "CC1CN(c2cc(=O)c3ccc4ccccc4c3o2)CCO1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1141182", "document_journal": "J Med Chem", "document_year": 2005,
+        "ligand_efficiency": {"bei": "18.01", "le": "0.33", "lle": "2.15", "sei":
+        "12.46"}, "molecule_chembl_id": "CHEMBL435507", "molecule_pref_name": null,
+        "parent_molecule_chembl_id": "CHEMBL435507", "pchembl_value": "5.32", "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        362154, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "4800.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "IC50", "units": "uM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "4.8"}, {"action_type": null, "activity_comment": null, "activity_id": 1412283,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL830918", "assay_description":
+        "Inhibition of mTOR protein isolated from HeLa cells", "assay_type": "B",
+        "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000219", "bao_label": "cell-based format",
+        "canonical_smiles": "O=c1cc(N2CCOCC2)oc2c(-c3ccccc3)cccc12", "data_validity_comment":
+        null, "data_validity_description": null, "document_chembl_id": "CHEMBL1141182",
+        "document_journal": "J Med Chem", "document_year": 2005, "ligand_efficiency":
+        {"bei": "18.23", "le": "0.33", "lle": "2.30", "sei": "13.13"}, "molecule_chembl_id":
+        "CHEMBL98350", "molecule_pref_name": "LY-294002", "parent_molecule_chembl_id":
+        "CHEMBL98350", "pchembl_value": "5.60", "potential_duplicate": 1, "qudt_units":
+        "http://www.openphacts.org/units/Nanomolar", "record_id": 362137, "relation":
+        "=", "src_id": 1, "standard_flag": 1, "standard_relation": "=", "standard_text_value":
+        null, "standard_type": "IC50", "standard_units": "nM", "standard_upper_value":
+        null, "standard_value": "2500.0", "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "IC50",
+        "units": "uM", "uo_units": "UO_0000065", "upper_value": null, "value": "2.5"},
+        {"action_type": null, "activity_comment": null, "activity_id": 1412288, "activity_properties":
+        [], "assay_chembl_id": "CHEMBL830918", "assay_description": "Inhibition of
+        mTOR protein isolated from HeLa cells", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000190", "bao_format":
+        "BAO_0000219", "bao_label": "cell-based format", "canonical_smiles": "O=c1cc(N2CCOCC2)oc2c1ccc1ccccc12",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1141182", "document_journal": "J Med Chem", "document_year": 2005,
+        "ligand_efficiency": {"bei": "18.46", "le": "0.34", "lle": "2.41", "sei":
+        "12.17"}, "molecule_chembl_id": "CHEMBL104468", "molecule_pref_name": null,
+        "parent_molecule_chembl_id": "CHEMBL104468", "pchembl_value": "5.19", "potential_duplicate":
+        1, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        362138, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "6400.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "IC50", "units": "uM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "6.4"}, {"action_type": null, "activity_comment": null, "activity_id": 1412303,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL830918", "assay_description":
+        "Inhibition of mTOR protein isolated from HeLa cells", "assay_type": "B",
+        "assay_variant_accession": null, "assay_variant_mutation": null, "bao_endpoint":
+        "BAO_0000190", "bao_format": "BAO_0000219", "bao_label": "cell-based format",
+        "canonical_smiles": "O=c1cc(N2CCOCC2)nc2c3ccccc3ccn12", "data_validity_comment":
+        null, "data_validity_description": null, "document_chembl_id": "CHEMBL1141182",
+        "document_journal": "J Med Chem", "document_year": 2005, "ligand_efficiency":
+        {"bei": "18.75", "le": "0.34", "lle": "3.60", "sei": "11.26"}, "molecule_chembl_id":
+        "CHEMBL179242", "molecule_pref_name": null, "parent_molecule_chembl_id": "CHEMBL179242",
+        "pchembl_value": "5.28", "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 362184, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "5300.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "IC50", "units": "uM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "5.3"}, {"action_type": null, "activity_comment": null, "activity_id": 1459738,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL830270", "assay_description":
+        "Inhibition of Mammalian target of Rapamycin mTOR", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000190", "bao_format":
+        "BAO_0000357", "bao_label": "single protein format", "canonical_smiles": "O=c1cc(N2CCOCC2)oc2c(-c3cccc4c3sc3ccccc34)cccc12",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1138727", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2004, "ligand_efficiency": {"bei": "13.95", "le": "0.26", "lle": "0.11", "sei":
+        "13.52"}, "molecule_chembl_id": "CHEMBL188678", "molecule_pref_name": null,
+        "parent_molecule_chembl_id": "CHEMBL188678", "pchembl_value": "5.77", "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        382117, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "1700.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "IC50", "units": "uM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "1.7"}, {"action_type": null, "activity_comment": null, "activity_id": 1459744,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL830270", "assay_description":
+        "Inhibition of Mammalian target of Rapamycin mTOR", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000190", "bao_format":
+        "BAO_0000357", "bao_label": "single protein format", "canonical_smiles": "O=c1cc(N2CCOCC2)oc2c(-c3ccccc3)cccc12",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1138727", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2004, "ligand_efficiency": {"bei": "18.23", "le": "0.33", "lle": "2.30", "sei":
+        "13.13"}, "molecule_chembl_id": "CHEMBL98350", "molecule_pref_name": "LY-294002",
+        "parent_molecule_chembl_id": "CHEMBL98350", "pchembl_value": "5.60", "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        382146, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "2500.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "IC50", "units": "uM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "2.5"}, {"action_type": null, "activity_comment": null, "activity_id": 1459749,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL830270", "assay_description":
+        "Inhibition of Mammalian target of Rapamycin mTOR", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000190", "bao_format":
+        "BAO_0000357", "bao_label": "single protein format", "canonical_smiles": "O=c1cc(N2CCOCC2)oc2c1ccc1ccccc12",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1138727", "document_journal": "Bioorg Med Chem Lett", "document_year":
+        2004, "ligand_efficiency": {"bei": "18.46", "le": "0.34", "lle": "2.41", "sei":
+        "12.17"}, "molecule_chembl_id": "CHEMBL104468", "molecule_pref_name": null,
+        "parent_molecule_chembl_id": "CHEMBL104468", "pchembl_value": "5.19", "potential_duplicate":
+        0, "qudt_units": "http://www.openphacts.org/units/Nanomolar", "record_id":
+        382181, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "6400.0", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "IC50", "units": "uM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "6.4"}, {"action_type": null, "activity_comment": null, "activity_id": 1468060,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL829473", "assay_description":
+        "Inhibitory activity against macrophilin (FKBP-12)", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000190", "bao_format":
+        "BAO_0000357", "bao_label": "single protein format", "canonical_smiles": "C=CC[C@@H]1/C=C(\\C)C[C@H](C)C[C@H](OC)[C@H]2O[C@@](O)(C(=O)C(=O)N3CCCC[C@H]3C(=O)O[C@H](/C(C)=C/[C@@H]3CC[C@@H](O)[C@H](OC)C3)[C@H](C)[C@@H](O)CC1=O)[C@H](C)C[C@@H]2OC",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1138768", "document_journal": "J Med Chem", "document_year": 2004,
+        "ligand_efficiency": {"bei": "11.22", "le": "0.22", "lle": "4.38", "sei":
+        "5.06"}, "molecule_chembl_id": "CHEMBL269732", "molecule_pref_name": "TACROLIMUS
+        ANHYDROUS", "parent_molecule_chembl_id": "CHEMBL269732", "pchembl_value":
+        "9.02", "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 380024, "relation": "=", "src_id": 1, "standard_flag": 1, "standard_relation":
+        "=", "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": "0.95", "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "IC50", "units": "nM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        "0.95"}, {"action_type": null, "activity_comment": "Not Determined", "activity_id":
+        1468073, "activity_properties": [], "assay_chembl_id": "CHEMBL829473", "assay_description":
+        "Inhibitory activity against macrophilin (FKBP-12)", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000190", "bao_format":
+        "BAO_0000357", "bao_label": "single protein format", "canonical_smiles": "CCCC1O[C@@H]2C[C@H]3[C@@H]4CCC5=CC(=O)C=C[C@]5(C)[C@H]4[C@@H](O)C[C@]3(C)[C@]2(C(=O)CO)O1",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1138768", "document_journal": "J Med Chem", "document_year": 2004,
+        "ligand_efficiency": null, "molecule_chembl_id": "CHEMBL1370", "molecule_pref_name":
+        "BUDESONIDE", "parent_molecule_chembl_id": "CHEMBL1370", "pchembl_value":
+        null, "potential_duplicate": 0, "qudt_units": "http://www.openphacts.org/units/Nanomolar",
+        "record_id": 380048, "relation": null, "src_id": 1, "standard_flag": 0, "standard_relation":
+        null, "standard_text_value": null, "standard_type": "IC50", "standard_units":
+        "nM", "standard_upper_value": null, "standard_value": null, "target_chembl_id":
+        "CHEMBL2842", "target_organism": "Homo sapiens", "target_pref_name": "Serine/threonine-protein
+        kinase mTOR", "target_tax_id": "9606", "text_value": null, "toid": null, "type":
+        "IC50", "units": "nM", "uo_units": "UO_0000065", "upper_value": null, "value":
+        null}, {"action_type": null, "activity_comment": null, "activity_id": 1470074,
+        "activity_properties": [], "assay_chembl_id": "CHEMBL829473", "assay_description":
+        "Inhibitory activity against macrophilin (FKBP-12)", "assay_type": "B", "assay_variant_accession":
+        null, "assay_variant_mutation": null, "bao_endpoint": "BAO_0000190", "bao_format":
+        "BAO_0000357", "bao_label": "single protein format", "canonical_smiles": "C=CC[C@@H]1/C=C(\\C)C[C@H](C)C[C@H](OC)C2C[C@@](O)(C(=O)C(=O)N3CCCCC3C(=O)O[C@H](C(C)C[C@@H]3CC[C@@H](CC(=O)Nc4ccc(CCCC(=O)OC)cc4)C(OC)C3)[C@H](C)[C@@H](O)CC1=O)[C@H](C)C[C@@H]2OC",
+        "data_validity_comment": null, "data_validity_description": null, "document_chembl_id":
+        "CHEMBL1138768", "document_journal": "J Med Chem", "document_year": 2004,
+        "ligand_efficiency": {"bei": "8.65", "le": null, "lle": null, "sei": null},
+        "molecule_chembl_id": "CHEMBL411735", "molecule_pref_name": null, "parent_molecule_chembl_id":
+        "CHEMBL411735", "pchembl_value": "8.84", "potential_duplicate": 0, "qudt_units":
+        "http://www.openphacts.org/units/Nanomolar", "record_id": 379998, "relation":
+        "=", "src_id": 1, "standard_flag": 1, "standard_relation": "=", "standard_text_value":
+        null, "standard_type": "IC50", "standard_units": "nM", "standard_upper_value":
+        null, "standard_value": "1.45", "target_chembl_id": "CHEMBL2842", "target_organism":
+        "Homo sapiens", "target_pref_name": "Serine/threonine-protein kinase mTOR",
+        "target_tax_id": "9606", "text_value": null, "toid": null, "type": "IC50",
+        "units": "nM", "uo_units": "UO_0000065", "upper_value": null, "value": "1.45"}],
+        "page_meta": {"limit": 50, "next": "/chembl/api/data/activity.json?limit=50&offset=50&target_chembl_id=CHEMBL2842",
+        "offset": 0, "previous": null, "total_count": 17574}}'
+    headers:
+      Connection:
+      - Keep-Alive
+      Content-Disposition:
+      - inline
+      Content-Length:
+      - '72920'
+      Content-Type:
+      - application/json
+      Strict-Transport-Security:
+      - max-age=0
+      X-ChEMBL-in-cache:
+      - 'True'
+      X-ChEMBL-retrieval-time:
+      - '0.6468515396118164'
+    status:
+      code: 200
+      message: OK
+version: 1
